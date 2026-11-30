@@ -7,6 +7,7 @@
     "outcome_type": "how the outcome is reported (change = change from baseline score, msd = endpoint mean and standard deviation, response = response (dichotomous outcome), remission = remission (dichotomous outcome), imsd = imputed endpoint mean and standard deviation (calculated for studies initially reported only as change from baseline) ",
     "instrument": "depression instrument used to measure outcome",
     "rating": "describes who administers or completes the depression instrument (clinician = clinician-rated scale, self-report = self-report scale)",
+    "raters": "describes the independence of the raters. independent = blinded/centralized raters who did not oversee patients. non-independent = raters who likely had other contact with the patients before/during/after dosing. NA for self-report.",
     "instrument_symptom": "describes the symptom the instrument surveys (depression)",
     "primary_instrument": "describes if the instrument listed was reported as or chosen as the primary outcome instrument (1 = yes, 0 = no)",
     "cov_time_point": "timepoint at which the outcome measure was taken according to Covidence data extraction template timepoint",
